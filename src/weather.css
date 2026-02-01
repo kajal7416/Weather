@@ -1,0 +1,197 @@
+body{
+    display: inline !important;
+    font-family: "Public Sans", sans-serif;
+}
+.main1{
+    color: white;
+    background-image: url('weather-and-sky-4k-nb.jpg');
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100%;
+    width: 100%;
+}
+.title{
+    margin: auto;
+    text-align: center;
+}
+.show1{
+    margin: auto;
+    width: 1200px;
+    padding: 30px 0;
+    height: 130vh;
+}
+.weather-app{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.weather-app h1{
+    font-size: 30px;
+
+}
+.form{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: white;
+    margin: auto;
+}
+input{
+    padding: 10px 20px;
+    font-size: 20px;
+    border: none;
+    width: 150px;
+    background-color: transparent;
+}
+.form i{
+    color: black;
+}
+.form button{
+    padding: 10px 20px;
+    font-size: 19px;
+    border-radius: 0;
+    background-color: black;
+    color: white;
+}
+.name h5{
+    font-weight: 400;
+    margin: 10px 0;
+    letter-spacing: 1px;
+    font-size: 15px;
+}
+.weather1{
+    display: flex;
+    gap: 30px;
+    padding: 40px 0;
+    justify-content: space-evenly;
+}
+.detail{
+    font: 20px;
+    color: white;
+    width: 20%;
+    /* background-color: black;   */
+    padding: 20px 20px;
+    border-radius: 20px;
+}
+.name{
+    font: 20px;
+    color: white;
+    width: auto;
+    background-color: black;
+    padding: 20px 20px;
+    border-radius: 20px;
+}
+.water i{
+    font-size: 50px;
+}
+.name1{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+.detail h2{
+    font-size: xx-large;
+}
+.detail h5{
+    font-weight: 600;
+    margin: 10px 0;
+    letter-spacing: 1px;
+    font-size: 16px;
+
+}
+.temp{
+    font-size: 50px;
+    margin: 0;
+}
+.weather{
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+}
+.wed{
+    text-align: center;
+    font: 20px;
+    color: white;
+    width: 50%;
+    background-color: black;
+    padding: 20px 20px;
+    border-radius: 20px;
+    line-height: 30px;
+}
+
+.web i{
+    font-size: 20px !important;
+    padding: 10px 10px;
+    border-radius: 50%;
+}
+.web h4{
+    font-size: 30px;
+}
+
+.fa-solid, .fas{
+    /* background-color: white; */
+    padding: 10px 10px;
+    border-radius: 50%;
+    color: white;
+}
+.input :focus-visible{
+    outline: none;
+}
+div h3{
+    font-size: 25px;
+}
+@media screen and (max-width: 567px){
+    .weather1{
+        flex-direction: column;
+        padding-bottom: 20px;
+        gap: 10px;
+    }
+    .detail{
+        padding: 0;
+    }
+    .wed{
+        line-height: 20px;
+    }
+}
+@media screen and (max-width: 767px) {
+    .show1 {
+        width: 100%;
+    }
+    .no-data{
+        text-align: center;
+    }
+    .weather1{
+        margin: 0 20px;
+    }
+    .title h1{
+        font-size: 2.2em;
+    }
+    
+    .weather{
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+margin: 0 20px;
+gap: 10px;
+    }
+    .temp{
+        font-size: 16px;
+    }
+    .wed{
+        width: 100%;
+        padding: 0;
+    }
+    .detail{
+    width: 100%;
+    }
+    .detail h2{
+        margin: 0;
+        display: none;
+    }
+    .detail h5{
+        font-size: 13px;
+    }
+    .name1 h1{
+        font-size: 1.2em;
+    }
+}
